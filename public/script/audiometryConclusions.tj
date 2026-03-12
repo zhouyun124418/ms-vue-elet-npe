@@ -1,0 +1,92 @@
+let msg = ''
+// 结论一：右耳高频听力损失、右耳语频正常、左耳高频正常、左耳语频正常
+if (obj.rightGaoPing > 29 && obj.rightYuPing > 25 && obj.leftGaoPing < 30 && obj.leftYuPing > 25) {
+  if (obj.rightGaoPing > 29 && obj.rightGaoPing <= 45) {
+    msg = '高频听力损失（右耳轻度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.rightGaoPing > 45 && obj.rightGaoPing <= 64) {
+    msg = '高频听力损失（右耳中度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '高频听力损失（右耳重度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+  // 结论二：右耳高频听力损失、右耳语频听力损失、左耳高频正常、左耳语频正常
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing < 25 && obj.leftGaoPing < 30 && obj.leftYuPing > 25) {
+  msg = '语频、高频听力损失（右耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论三：右耳高频听力损失、右耳语频听力损失、左耳高频听力损失、左耳语频正常
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing < 25 && obj.leftGaoPing > 29 && obj.leftYuPing > 25) {
+  if (obj.rightGaoPing > 29 && obj.rightGaoPing <= 45) {
+    msg = '语频、高频听力损失（右耳轻度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.rightGaoPing > 45 && obj.rightGaoPing <= 64) {
+    msg = '语频、高频听力损失（右耳中度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '语频、高频听力损失（右耳重度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+  //结论四：右耳高频听力损失、右耳语频听力损失、左耳高频听力损失、左耳语频听力损失
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing < 25 && obj.leftGaoPing > 29 && obj.leftYuPing < 25) {
+  msg = '语频、高频听力损失（双耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论五：右耳高频听力损失、右耳语频正常、左耳高频听力损失、左耳语频听力损失
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing > 25 && obj.leftGaoPing > 29 && obj.leftYuPing < 25) {
+  if (obj.rightGaoPing > 29 && obj.rightGaoPing <= 45) {
+    msg = '高频听力损失（右耳轻度）、语频、高频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.rightGaoPing > 45 && obj.rightGaoPing <= 64) {
+    msg = '高频听力损失（右耳中度）、语频、高频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '高频听力损失（右耳重度）、语频、高频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+  //结论六： 右耳高频听力损失、右耳语频正常、左耳高频正常、左耳语频听力损失
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing > 25 && obj.leftGaoPing < 30 && obj.leftYuPing < 25) {
+  if (obj.rightGaoPing > 29 && obj.rightGaoPing <= 45) {
+    msg = '高频听力损失（右耳轻度）、语频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.rightGaoPing > 45 && obj.rightGaoPing <= 64) {
+    msg = '高频听力损失（右耳中度）、语频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '高频听力损失（右耳重度）、语频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+  // 结论七：右耳高频听力损失、右耳语频正常、左耳高频听力损失、左耳语频正常
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing > 25 && obj.leftGaoPing > 29 && obj.leftYuPing > 25) {
+  if (obj.rightGaoPing > 29 && obj.rightGaoPing <= 45) {
+    msg = '高频听力损失（双耳轻度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.rightGaoPing > 45 && obj.rightGaoPing <= 64) {
+    msg = '高频听力损失（右耳中度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '高频听力损失（右耳重度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+  // 结论八：右耳高频听力损失、右耳语频听力损失、左耳高频正常、左耳语频听力损失
+} else if (obj.rightGaoPing > 29 && obj.rightYuPing < 25 && obj.leftGaoPing < 30 && obj.leftYuPing < 25) {
+  msg = '语频、高频听力损失（右耳）语频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论九： 右耳高频正常、右耳语频听力损失、左耳高频听力损失、左耳语频听力损失
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing < 25 && obj.leftGaoPing > 29 && obj.leftYuPing < 25) {
+  msg = '语频听力损失（右耳）语频、高频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论十：右耳高频正常、右耳语频正常、左耳高频听力损失、左耳语频听力损失
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing > 25 && obj.leftGaoPing > 29 && obj.leftYuPing < 25) {
+  msg = '语频、高频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论十一：右耳高频正常、右耳语频正常、左耳高频正常、左耳语频听力损失
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing > 25 && obj.leftGaoPing < 30 && obj.leftYuPing < 25) {
+  msg = '语频听力损失（左耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论十二：右耳高频正常、右耳语频听力损失、左耳高频正常、左耳语频听力损失
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing < 25 && obj.leftGaoPing < 30 && obj.leftYuPing < 25) {
+  msg = '语频听力损失（双耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论十三：右耳高频正常、右耳语频听力损失、左耳高频正常、左耳语频正常
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing < 25 && obj.leftGaoPing < 30 && obj.leftYuPing > 25) {
+  msg = '语频听力损失（右耳）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  // 结论十四：右耳高频正常、右耳语频正常、左耳高频听力损失、左耳语频正常
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing > 25 && obj.leftGaoPing > 29 && obj.leftYuPing > 25) {
+  if (obj.leftGaoPing > 29 && obj.leftGaoPing <= 45) {
+    msg = '高频听力损失（左耳轻度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.leftGaoPing > 45 && obj.leftGaoPing <= 64) {
+    msg = '高频听力损失（左耳中度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '高频听力损失（左耳重度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+  // 结论十五：右耳高频正常、右耳语频听力损失、左耳高频听力损失、左耳语频正常
+} else if (obj.rightGaoPing < 30 && obj.rightYuPing < 25 && obj.leftGaoPing > 29 && obj.leftYuPing > 25) {
+  if (obj.leftGaoPing > 29 && obj.leftGaoPing <= 45) {
+    msg = '语频听力损失（右耳）高频听力损失（左耳轻度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else if (obj.leftGaoPing > 45 && obj.leftGaoPing <= 64) {
+    msg = '语频听力损失（右耳）高频听力损失（左耳中度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  } else {
+    msg = '语频听力损失（右耳）高频听力损失（左耳重度）、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+  }
+} else {
+  msg = '听力正常、双耳高频平均听阈=' + obj.binauralGaoPing + 'dB(HL)'
+}
+return msg

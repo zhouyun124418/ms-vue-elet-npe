@@ -1,0 +1,24 @@
+// 计算公式解析脚本
+// 校验数据是否存在或者为空
+if (obj.dataList.length == 0 || obj.formula == null || obj.formula == '') {
+    return ''
+}
+// 对计算公式进行正则匹配得到包含「」的数组
+let formulaMatch = obj.formula.match(/「.*?」/g)
+for (let i = 0, formulaMatchLen = formulaMatch.length; i < formulaMatchLen; i++) {
+    // 替换特殊字符后找到数据中对应的bhkItmCode
+    let item = formulaMatch[i].replace('「', '').replace('」', '')
+    // dataList数据格式如[{bhkItmCode:1,rslt}]，bhkItmCode代表项目中被「」包裹的值，rslt表示要替换的值
+    for (let j = 0, dataListLen = obj.dataList.length; j < dataListLen; j++) {
+        // 判断公式中的项目id是否存在于数据中，并且检测结果不为空
+        if (item == obj.dataList[j].bhkItmCode && obj.dataList[j].rslt) {
+            obj.formula = obj.formula.replace(formulaMatch[i], obj.dataList[j].rslt)
+        }
+    }
+}
+// 此时得到的公式应该为没有特殊符号的公式，如果有则代表有不完全匹配的情况。示例(「bhkItmCode1」+「bhkItmCode2」) / (「bhkItmCode1」-「bhkItmCode2」)替换成功为：(5+4)/(5-4)，不成功为：(5+「bhkItmCode2」)/(5-「bhkItmCode2」)
+if (obj.formula.indexOf('「') != -1 && obj.formula.indexOf('」') != -1) {
+    return ''
+}
+// 将字符串变为可执行的代码
+return eval(obj.formula).toFixed(2)

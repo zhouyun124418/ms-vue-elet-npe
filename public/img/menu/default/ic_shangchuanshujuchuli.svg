@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_shangchuanshujuchuli</title>
+    <g id="设计规范" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="导航组件-二级菜单" transform="translate(-602.000000, -853.000000)">
+            <g id="ic_shangchuanshujuchuli" transform="translate(602.000000, 853.000000)">
+                <rect id="矩形" fill="#D8D8D8" opacity="0" x="0" y="0" width="16" height="16"></rect>
+                <g id="编组" transform="translate(2.000000, 2.000000)" stroke="#4B6267" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.33333333">
+                    <path d="M10,1.33331 L1,1.33331 C0.447716667,1.33331 0,1.78102667 0,2.33331 L0,11.6666433 C0,12.2189433 0.447716667,12.6666433 1,12.6666433 L11,12.6666433 C11.5523,12.6666433 12,12.2189433 12,11.6666433 L12,6.99997667 L12,4.66664333" id="路径"></path>
+                    <polyline id="路径" points="8.74756667 2.82844333 10.1617667 1.41421333 8.74756667 0"></polyline>
+                    <line x1="6" y1="4.33331" x2="6" y2="9.99997667" id="路径"></line>
+                    <line x1="8.66666667" y1="6.66664333" x2="8.66666667" y2="9.99997667" id="路径"></line>
+                    <line x1="3.33333333" y1="6.66664333" x2="3.33333333" y2="9.99997667" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

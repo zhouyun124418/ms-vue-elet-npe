@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>img_successful</title>
+    <defs>
+        <radialGradient cx="50%" cy="50%" fx="50%" fy="50%" r="58.6853158%" id="radialGradient-1">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#DFF3E8" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="21.5274172%" y1="13.1570849%" x2="81.9839704%" y2="85.1796756%" id="linearGradient-2">
+            <stop stop-color="#31C49D" offset="0%"></stop>
+            <stop stop-color="#2DC494" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="100%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#5EDAB7" offset="0%"></stop>
+            <stop stop-color="#1EA97D" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图画板" transform="translate(-529.000000, -349.000000)">
+            <g id="img_successful" transform="translate(529.000000, 349.000000)">
+                <circle id="椭圆形" fill="url(#radialGradient-1)" cx="30" cy="30" r="30"></circle>
+                <path d="M30,51.6 C18.0706494,51.6 8.4,41.9293506 8.4,30 C8.4,18.0706494 18.0706494,8.4 30,8.4 C41.9293506,8.4 51.6,18.0706494 51.6,30 C51.6,41.9293506 41.9293506,51.6 30,51.6 Z" id="路径" fill="url(#linearGradient-2)"></path>
+                <path d="M8.4,30 C8.4,18.0706494 18.0706494,8.4 30,8.4 L30,8.4 L30,51.6 C18.0706494,51.6 8.4,41.9293506 8.4,30 Z" id="形状结合" fill="url(#linearGradient-3)"></path>
+                <path d="M40.4493908,24.8204515 L28.5132403,36.6846257 C28.4725574,36.744015 28.4272667,36.8007222 28.3739025,36.8532912 C27.9060691,37.3155696 27.1476663,37.3155696 26.6795178,36.8532912 L20.7506092,30.9963219 C20.2831303,30.5340052 20.2831303,29.7848576 20.7506092,29.3232306 C21.2184032,28.8609139 21.976806,28.8609139 22.4446394,29.3232306 L27.5088105,34.325301 L38.7550062,23.1467088 C39.223194,22.6844304 39.9812424,22.6844304 40.4493908,23.1467088 C40.9168697,23.6089871 40.9168697,24.3580965 40.4493908,24.8204515 Z" id="路径" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF"></path>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="登陆页" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="web端" transform="translate(-1236.000000, -412.000000)">
+            <g id="分组-6" transform="translate(1180.000000, 257.000000)">
+                <g id="用户名" transform="translate(42.000000, 146.000000)">
+                    <g id="ic_user" transform="translate(14.000000, 9.000000)">
+                        <rect id="矩形" fill="#D8D8D8" opacity="0" x="0" y="0" width="32" height="32"></rect>
+                        <path d="M16.5,20.28 C14.64,20.28 12.96,19.57 11.6,18.44 C9.03,20.17 7.25,23.21 7,26.73 C7.9,26.86 9.5,27 11.78,27 L21.21,27 C23.5,27 25.1,26.86 26,26.73 C25.76,23.21 23.97,20.17 21.4,18.44 C20.04,19.57 18.36,20.28 16.5,20.28 Z M16.43,18.44 C19.92,18.44 22.77,15.42 22.77,11.72 C22.77,8.01 19.92,5 16.43,5 C12.94,5 10.1,8.01 10.1,11.72 C10.1,15.42 12.94,18.44 16.43,18.44 Z" id="分组-1" fill="#626878"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

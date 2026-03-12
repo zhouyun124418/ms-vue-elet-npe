@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="17px" height="16px" viewBox="0 0 17 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_wenjianjia</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图画板" transform="translate(-311.000000, -286.000000)">
+            <g id="ic_wenjianjia" transform="translate(311.875000, 286.000000)">
+                <rect id="矩形" fill-opacity="0" fill="#D8D8D8" x="0" y="0" width="16" height="16"></rect>
+                <g id="编组" transform="translate(0.125000, 1.065000)" fill-rule="nonzero">
+                    <path d="M14.576,1.968 L9.84,1.968 C9.84,0.88 8.96,0 7.872,0 L1.744,0 C0.784,0 0,0.776 0,1.744 L0,11.392 L15.752,11.392 L15.752,3.144 C15.752,2.496 15.224,1.968 14.576,1.968 Z" id="路径" fill="#3D94E2"></path>
+                    <polygon id="路径" fill="#D4EBFF" points="1.968 7.328 1.968 2.864 13.784 2.864 13.784 7.328"></polygon>
+                    <path d="M14.616,13.84 L1.136,13.84 C0.504,13.84 0,13.328 0,12.704 L0,5.28 C0,4.648 0.512,4.144 1.136,4.144 L14.608,4.144 C15.24,4.144 15.7440925,4.656 15.7440925,5.28 L15.7440925,12.704 C15.752,13.328 15.24,13.84 14.616,13.84 Z" id="路径" fill="#449EFE"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64px" height="64px" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="21.5274172%" y1="13.1570849%" x2="81.9839704%" y2="85.1796756%" id="linearGradient-1">
+            <stop stop-color="#34C799" offset="0%"></stop>
+            <stop stop-color="#28BB95" offset="100%"></stop>
+        </linearGradient>
+        <path d="M64,32 C64,14.328 49.672,0 32,0 C14.328,0 0,14.328 0,32 C0,49.672 14.328,64 32,64 C49.672,64 64,49.672 64,32 Z" id="path-2"></path>
+    </defs>
+    <g id="5.5、创建工单" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="5.5.5、创建工单-创建工单成功" transform="translate(-803.000000, -238.000000)">
+            <g id="编组-3" transform="translate(754.000000, 238.000000)">
+                <g id="success" transform="translate(49.000000, 0.000000)">
+                    <g id="路径">
+                        <use fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                        <use fill="#69AB47" xlink:href="#path-2"></use>
+                    </g>
+                    <path d="M18.12,31.264 C17.424,31.952 17.424,33.056 18.12,33.744 L26.904,42.416 C27.6,43.104 28.72,43.104 29.416,42.416 C29.496,42.344 29.56,42.256 29.616,42.168 L47.304,24.592 C47.992,23.912 47.992,22.8 47.304,22.112 C46.608,21.432 45.488,21.432 44.792,22.112 L28.136,38.672 L20.632,31.264 C19.936,30.576 18.808,30.576 18.12,31.264 Z" id="路径" stroke="#FFFFFF" stroke-width="2.66666667" fill="#FFFFFF" stroke-dasharray="0,0"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

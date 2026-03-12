@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="26px" height="27px" viewBox="0 0 26 27" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_duqushenfenzheng</title>
+    <defs>
+        <filter x="-19.9%" y="-312.5%" width="139.9%" height="725.0%" filterUnits="objectBoundingBox" id="filter-1">
+            <feGaussianBlur stdDeviation="1" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+        <linearGradient x1="49.9924196%" y1="99.3118401%" x2="49.9924196%" y2="-0.688159879%" id="linearGradient-2">
+            <stop stop-color="#3BB1C0" offset="0%"></stop>
+            <stop stop-color="#44B3C0" offset="37%"></stop>
+            <stop stop-color="#B3DBE4" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="55.0828402%" cy="25.4052454%" fx="55.0828402%" fy="25.4052454%" r="1448.77373%" gradientTransform="translate(0.5508, 0.2541), scale(0.0773, 1), translate(-0.5508, -0.2541)" id="radialGradient-3">
+            <stop stop-color="#EEEDEF" offset="0%"></stop>
+            <stop stop-color="#EEEFEF" offset="45%"></stop>
+            <stop stop-color="#E7E6E6" offset="59%"></stop>
+            <stop stop-color="#CAC9CA" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="55.0828402%" cy="25.4052454%" fx="55.0828402%" fy="25.4052454%" r="1116.95221%" gradientTransform="translate(0.5508, 0.2541), scale(0.1002, 1), translate(-0.5508, -0.2541)" id="radialGradient-4">
+            <stop stop-color="#EEEDEF" offset="0%"></stop>
+            <stop stop-color="#EEEFEF" offset="45%"></stop>
+            <stop stop-color="#E7E6E6" offset="59%"></stop>
+            <stop stop-color="#CAC9CA" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="55.0828402%" cy="25.4052454%" fx="55.0828402%" fy="25.4052454%" r="1597.42081%" gradientTransform="translate(0.5508, 0.2541), scale(0.0701, 1), translate(-0.5508, -0.2541)" id="radialGradient-5">
+            <stop stop-color="#EEEDEF" offset="0%"></stop>
+            <stop stop-color="#EEEFEF" offset="45%"></stop>
+            <stop stop-color="#E7E6E6" offset="59%"></stop>
+            <stop stop-color="#CAC9CA" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="55.0828402%" cy="25.4052454%" fx="55.0828402%" fy="25.4052454%" r="1291.02377%" gradientTransform="translate(0.5508, 0.2541), scale(0.0867, 1), translate(-0.5508, -0.2541)" id="radialGradient-6">
+            <stop stop-color="#EEEDEF" offset="0%"></stop>
+            <stop stop-color="#EEEFEF" offset="45%"></stop>
+            <stop stop-color="#E7E6E6" offset="59%"></stop>
+            <stop stop-color="#CAC9CA" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="55.0828402%" cy="25.4052454%" fx="55.0828402%" fy="25.4052454%" r="1396.2813%" gradientTransform="translate(0.5508, 0.2541), scale(0.0802, 1), translate(-0.5508, -0.2541)" id="radialGradient-7">
+            <stop stop-color="#EEEDEF" offset="0%"></stop>
+            <stop stop-color="#EEEFEF" offset="45%"></stop>
+            <stop stop-color="#E7E6E6" offset="59%"></stop>
+            <stop stop-color="#CAC9CA" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="55.0828402%" cy="25.4052454%" fx="55.0828402%" fy="25.4052454%" r="111.928994%" gradientTransform="translate(0.5508, 0.2541), scale(1, 0.9777), translate(-0.5508, -0.2541)" id="radialGradient-8">
+            <stop stop-color="#EEEDEF" offset="0%"></stop>
+            <stop stop-color="#EEEFEF" offset="45%"></stop>
+            <stop stop-color="#E7E6E6" offset="59%"></stop>
+            <stop stop-color="#CAC9CA" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g id="设计规范" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="图标-常用工具栏图标" transform="translate(-947, -818)">
+            <g id="ic_duqushenfenzheng" transform="translate(947, 818)">
+                <rect id="矩形" x="0" y="0" width="26" height="26"></rect>
+                <path d="M6,23.96 L21.05,23.96 L21.05,23 L6,23.48 L6,23.96 Z" id="路径备份" fill="#9E9E9E" filter="url(#filter-1)"></path>
+                <g id="barcode备份" transform="translate(1, 4)">
+                    <path d="M1.59705837,0 L22.4176498,0 C23.2891068,0 24,0.723740958 24,1.60702279 L24,16.3923659 C24,17.2756478 23.2884939,18 22.4176498,18 L1.59705837,18 C0.71321324,17.990629 0.00129235346,17.2739938 0,16.3923659 L0,1.60702279 C0.00162749179,0.725633183 0.713451554,0.00936788657 1.59705837,0 Z" id="路径" fill="url(#linearGradient-2)"></path>
+                    <g id="编组-16" transform="translate(1.5198, 3.9121)">
+                        <rect id="矩形" fill="url(#radialGradient-3)" x="10.7951586" y="2.13149047" width="9.19381033" height="1"></rect>
+                        <rect id="矩形" fill="url(#radialGradient-4)" x="10.7951586" y="3.90661188" width="7.0880956" height="1"></rect>
+                        <rect id="矩形" fill="url(#radialGradient-5)" x="10.7951586" y="5.66706286" width="10.1283898" height="1"></rect>
+                        <rect id="矩形" fill="url(#radialGradient-6)" x="10.7951586" y="7.44218426" width="8.18569021" height="1"></rect>
+                        <rect id="矩形" fill="url(#radialGradient-7)" x="10.7951586" y="9.20202398" width="8.85307186" height="1"></rect>
+                        <path d="M4.96767274,0.0018338031 C6.37231016,0.00318931994 7.60735363,0.929418575 7.99870663,2.27497829 C8.39005964,3.62053801 7.84371936,5.06222532 6.65788264,5.81315584 C8.52092247,6.48256127 9.80827442,8.19062799 9.93534549,10.1617143 L0,10.1617143 C0.133384325,8.18839427 1.42583393,6.48122515 3.29217098,5.81315584 C2.10679444,5.06435081 1.55860646,3.62545053 1.94627933,2.28041895 C2.33395219,0.935387368 3.56457988,0.00656204929 4.96767274,0 L4.96767274,0.0018338031 Z" id="路径" fill="url(#radialGradient-8)"></path>
+                        <path d="M4.96767274,0.311746528 C6.59843726,0.311746528 7.91604106,1.71766224 7.91604106,3.46283153 L7.91604106,3.61259211 C7.84188754,1.94077495 6.5518615,0.610045166 4.96522139,0.610045166 C3.39328941,0.610045166 2.10326337,1.94138622 2.02910985,3.61259211 L2.02910985,3.46466533 C2.03278689,1.71766224 3.35100352,0.311746528 4.96767274,0.311746528 Z" id="路径" fill="#F7F7F8"></path>
+                    </g>
+                    <path d="M2.11981002,0.636940945 L21.8789643,0.636940945 C22.7210051,0.636940945 23.3889995,1.33195232 23.3889995,2.18650457 L23.3889995,2.76598635 C23.3889995,1.91021157 22.7210051,1.21642273 21.8789643,1.21642273 L2.11981002,1.21642273 C1.2924774,1.21642273 0.609774782,1.9114341 0.609774782,2.76598635 L0.609774782,2.18650457 C0.609774782,1.33500866 1.29186456,0.636940945 2.11981002,0.636940945 Z" id="路径" fill="#F7F7F8"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

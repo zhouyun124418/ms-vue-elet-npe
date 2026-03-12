@@ -1,0 +1,171 @@
+.ms-circle-text {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-size: 14px !important;
+  vertical-align: middle;
+}
+.ms-circle-text::before {
+  display: inline-flex !important;
+  align-items: center !important;
+  width: 6px;
+  height: 6px;
+  margin-right: 4px !important;
+  content: ' ' !important;
+  border-radius: 4px;
+}
+
+/* 正常、完成状态 */
+.ms-circle-complete {
+  color: #15b150 !important;
+}
+.ms-circle-complete::before {
+  background-color: #15b150 !important;
+}
+
+/* 常规 */
+.ms-circle-normal {
+  color: #4276f0 !important;
+}
+.ms-circle-normal::before {
+  background-color: #4276f0 !important;
+}
+
+/* 进行中/待办 */
+.ms-circle-underway {
+  color: #ff911a !important;
+}
+.ms-circle-underway::before {
+  background-color: #ff911a !important;
+}
+
+/* 结束 */
+.ms-circle-finish {
+  color: #e53400 !important;
+}
+.ms-circle-finish::before {
+  background-color: #e53400 !important;
+}
+
+/* 树形组件 */
+.custom-tree-node {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  width: 100%;
+  padding-right: 4px;
+  overflow: hidden;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.custom-tree-node .custom-tree-node-text {
+  display: inline-block;
+  max-width: calc(100% - 20px);
+  overflow: hidden;
+  font-family: 'Harmony Regular', 'Microsoft YaHei', '微软雅黑' !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  color: #000 !important;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.custom-tree-node .custom-tree-node-icon {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-left: 4px;
+}
+
+/* 列表组件中添加停用标签 */
+.ms-table .ms-table-ifEnable-icon {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-left: 6px;
+  line-height: 14px;
+  text-align: center;
+  vertical-align: text-top;
+}
+.ms-table .ms-table-disabled-icon {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-left: 6px;
+  line-height: 14px;
+  text-align: center;
+  vertical-align: text-bottom;
+}
+.ms-wangeditor p {
+  font-size: 12px !important;
+}
+.ms-wangeditor .w-e-text-container p {
+  font-family: 'Harmony Regular', 'Microsoft YaHei', '微软雅黑' !important;
+  font-size: 12px !important;
+  color: #202937 !important;
+}
+.ms-wangeditor .w-e-text p {
+  font-family: 'Harmony Regular', 'Microsoft YaHei', '微软雅黑' !important;
+  font-size: 12px !important;
+  color: #202937 !important;
+}
+.ms-dialog .el-dialog__header .el-dialog__headerbtn.el-full-screen {
+  right: 30px !important;
+  font-size: 14px;
+  color: #8fa9c6 !important;
+}
+.standard-dialog {
+  display: flex;
+  flex-direction: column;
+
+  /* min-height: 40vh; */
+
+  /* max-height: 90vh; */
+  height: 90%;
+}
+.standard-dialog .el-dialog__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  height: 0;
+}
+.standard-dialog .container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.standard-dialog .container > .aside {
+  display: flex;
+  flex-direction: column;
+  width: 260px;
+  height: 100%;
+
+  /* background: #f2f7f9 !important; */
+  border-right: 1px solid #c6cfde;
+}
+.standard-dialog .container > .main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 0;
+  height: 100%;
+}
+.ms-big-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #c6cfde;
+}
+.ms-small-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-top: 1px solid #c6cfde;
+}
+.ms-skin-theme-default {
+  --tableBodyTrTdColor: #000;
+  --tableTheadColor: #000;
+  --tableTheadTrThColor: #000;
+
+  /* 页面背景色，由#f2f7f9改为#fff */
+  --pageBackGroundColor: #fff;
+}

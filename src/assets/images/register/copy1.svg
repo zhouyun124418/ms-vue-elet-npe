@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="12px" viewBox="0 0 12 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>copy</title>
+    <g id="revoke" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-53" transform="translate(-432, -620)">
+            <g id="编组" transform="translate(0, 120)">
+                <g id="编组-11" transform="translate(0, 161)">
+                    <g id="编组-2" transform="translate(0, 39)">
+                        <g id="编组-3备份-7" transform="translate(0, 288)">
+                            <g id="copy" transform="translate(432, 12)">
+                                <rect id="矩形" x="0" y="0" width="12" height="12"></rect>
+                                <g id="编组" transform="translate(0.6667, 0.6667)" stroke="#333333" stroke-linejoin="round" stroke-width="0.842105263">
+                                    <path d="M2.24561404,2.08606316 L2.24561404,0.789473684 C2.24561404,0.353459649 2.59907368,0 3.03508772,0 L9.87719298,0 C10.313207,0 10.6666667,0.353459649 10.6666667,0.789473684 L10.6666667,7.63157895 C10.6666667,8.06759298 10.313207,8.42105263 9.87719298,8.42105263 L8.56597895,8.42105263" id="路径" stroke-linecap="round"></path>
+                                    <path d="M7.63157895,2.24561404 L0.789473684,2.24561404 C0.353459649,2.24561404 0,2.59907368 0,3.03508772 L0,9.87719298 C0,10.313207 0.353459649,10.6666667 0.789473684,10.6666667 L7.63157895,10.6666667 C8.06759298,10.6666667 8.42105263,10.313207 8.42105263,9.87719298 L8.42105263,3.03508772 C8.42105263,2.59907368 8.06759298,2.24561404 7.63157895,2.24561404 Z" id="路径"></path>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

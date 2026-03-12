@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>docking-log</title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="16" height="16"></rect>
+    </defs>
+    <g id="设计规范" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="导航组件-二级菜单" transform="translate(-602.000000, -780.000000)">
+            <g id="docking-log" transform="translate(602.000000, 780.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="路径"></g>
+                <path d="M4.33333333,14.6633333 L13.6633333,14.6633333 L13.6633333,3.33333333 L4.33333333,3.33333333 L4.33333333,14.6633333 Z" id="路径" stroke="#335056" stroke-width="1.33333333" stroke-linejoin="round" stroke-dasharray="0,0" mask="url(#mask-2)"></path>
+                <g id="编组" mask="url(#mask-2)" stroke="#335056" stroke-dasharray="0">
+                    <g transform="translate(6.000000, 6.000000)">
+                        <path d="M5.16833333,0.83334256 C4.49833333,0.16834256 3.58333333,0.58334256 3.33333333,0.83334256 L2.83333333,1.33334256 L4.66833333,3.16834256 L5.16833333,2.66834256 C5.41833333,2.41834256 5.83333333,1.49834256 5.16833333,0.83334256 Z" id="路径-1"></path>
+                        <line x1="6.00166667" y1="0" x2="5.16666667" y2="0.835" id="路径-2"></line>
+                        <path d="M0.833333333,5.16831667 C1.49833333,5.83331667 2.41833333,5.41831667 2.66833333,5.16831667 L3.16833333,4.66831667 L1.33333333,2.83331667 L0.833333333,3.33331667 C0.583333333,3.58331667 0.168333333,4.49831667 0.833333333,5.16831667 Z" id="路径-3"></path>
+                        <line x1="2.83333333" y1="4.33166667" x2="3.49833333" y2="3.66666667" id="路径-4"></line>
+                        <line x1="0" y1="6.00166667" x2="0.835" y2="5.16666667" id="路径-5"></line>
+                        <line x1="1.66666667" y1="3.165" x2="2.33166667" y2="2.5" id="路径-6"></line>
+                    </g>
+                </g>
+                <path d="M11.6633333,3.33333333 L11.6633333,1.33333333 L2.66333333,1.33333333 C2.48333333,1.33333333 2.33333333,1.48333333 2.33333333,1.66333333 L2.33333333,12.6633333 L4.33333333,12.6633333" id="路径" stroke="#335056" stroke-width="1.33333333" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" mask="url(#mask-2)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

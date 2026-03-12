@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>questionnaire</title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="16" height="16"></rect>
+    </defs>
+    <g id="设计规范" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="导航组件-二级菜单" transform="translate(-752, -728)">
+            <g id="questionnaire" transform="translate(752, 728)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="path_0"></g>
+                <g id="编组" mask="url(#mask-2)" stroke="#335056" stroke-linejoin="round" stroke-width="1.26315789">
+                    <g transform="translate(2, 1.5)" id="路径">
+                        <path d="M0,0.975 C0,0.43652375 0.424152632,0 0.947368421,0 L8.52631579,0 C9.04954737,0 9.47368421,0.43652375 9.47368421,0.975 L9.47368421,13 L0.947368421,13 C0.424152632,13 0,12.5634925 0,12.025 L0,0.975 Z"></path>
+                        <path d="M9.47368421,6.5 C9.47368421,6.141005 9.75644211,5.85 10.1052632,5.85 L11.3684211,5.85 C11.7172421,5.85 12,6.141005 12,6.5 L12,12.025 C12,12.5634925 11.5758632,13 11.0526316,13 L9.47368421,13 L9.47368421,6.5 Z"></path>
+                        <line x1="1.89473684" y1="2.6" x2="4.42105263" y2="2.6" stroke-linecap="round"></line>
+                        <line x1="1.89473684" y1="4.875" x2="5.68421053" y2="4.875" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

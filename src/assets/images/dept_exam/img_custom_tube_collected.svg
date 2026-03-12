@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="126px" viewBox="0 0 42 126" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>img_shiguan1.2</title>
+    <defs>
+        <path d="M32.5,87.6616633 L32.5,0 L0,0 L0,87.6616633 C0,103.906254 7.27554345,117.074293 16.25,117.074293 C25.2244566,117.075964 32.5,103.906254 32.5,87.6616633 L32.5,87.6616633 Z" id="path-1"></path>
+        <filter x="-20.0%" y="-4.7%" width="140.0%" height="111.1%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.713724772   0 0 0 0 0.713724772   0 0 0 0 0.713724772  0 0 0 0.492498224 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="55.6884139%" y1="0%" x2="44.3115861%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#F53D3D" stop-opacity="0.728910006" offset="0%"></stop>
+            <stop stop-color="#BA2222" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图画板" transform="translate(-471.000000, -105.000000)">
+            <g id="编组-12" transform="translate(475.666667, 108.909119)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="路径">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-1"></use>
+                    <path stroke="#DEEBFE" stroke-width="0.5" d="M0.25,0.25 L32.25,0.25 L32.25,87.6616633 C32.25,95.7361884 30.445145,103.047784 27.5214725,108.339655 C26.0422926,111.016982 24.27757,113.175885 22.3141582,114.647763 C20.4460226,116.048218 18.3986843,116.824693 16.25,116.824293 C14.1012613,116.824293 12.0538304,116.047549 10.185621,114.646898 C8.2221981,113.174863 6.45747158,111.015929 4.97830072,108.338618 C2.05476155,103.046989 0.25,95.7359785 0.25,87.6616633 L0.25,87.6616633 L0.25,0.25 Z" stroke-linejoin="square" fill="#F4F9FF" fill-rule="evenodd"></path>
+                </g>
+                <polygon id="矩形" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 16.8452221 32.5 16.8452221 32.5 18.5297443 24.1666667 18.5297443"></polygon>
+                <polygon id="矩形备份-36" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 21.8987887 32.5 21.8987887 32.5 23.5833109 24.1666667 23.5833109"></polygon>
+                <polygon id="矩形备份-38" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 26.9523553 32.5 26.9523553 32.5 28.6368775 24.1666667 28.6368775"></polygon>
+                <polygon id="矩形备份-41" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 32.0059219 32.5 32.0059219 32.5 33.6904441 24.1666667 33.6904441"></polygon>
+                <path d="M3.33333333,37.904414 L3.33333333,89.4450004 C3.33333333,101.893954 8.94222339,112.020727 15.8344292,112.020727 C22.7266351,112.020727 28.3333333,101.892108 28.3333333,89.4450004 L28.3333333,37.904414 C20,37.9136437 11.6666667,37.8951844 3.33333333,37.904414 Z" id="路径" fill="url(#linearGradient-4)" fill-rule="nonzero" opacity="0.699999988" mask="url(#mask-2)"></path>
+                <ellipse id="椭圆形" fill="#FFFFFF" opacity="0.5" mask="url(#mask-2)" cx="25.4166667" cy="53.4835801" rx="1.25" ry="1.26339166"></ellipse>
+                <ellipse id="椭圆形备份" fill="#FFFFFF" opacity="0.5" mask="url(#mask-2)" cx="19.5833333" cy="83.8049798" rx="1.25" ry="1.26339166"></ellipse>
+                <ellipse id="椭圆形备份-3" fill="#FFFFFF" opacity="0.5" mask="url(#mask-2)" cx="8.75" cy="94.7543742" rx="1.25" ry="1.26339166"></ellipse>
+                <ellipse id="椭圆形备份-4" fill="#FFFFFF" opacity="0.5" mask="url(#mask-2)" cx="10.4166667" cy="64.4329744" rx="1.25" ry="1.26339166"></ellipse>
+                <ellipse id="椭圆形备份-2" fill="#FFFFFF" opacity="0.5" mask="url(#mask-2)" cx="25.4166667" cy="98.9656797" rx="1.25" ry="1.26339166"></ellipse>
+                <polygon id="路径" fill="#D6E6FF" fill-rule="nonzero" mask="url(#mask-2)" points="0 0 32.5 0 32.5 12.6339166 0 12.6339166"></polygon>
+                <rect id="光影" fill="#000000" opacity="0.100000001" mask="url(#mask-2)" x="5.68434189e-14" y="-0.241184388" width="16.6666667" height="119"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

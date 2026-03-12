@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="126px" viewBox="0 0 42 126" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>img_shiguan1.1</title>
+    <defs>
+        <path d="M32.5,87.6616633 L32.5,0 L0,0 L0,87.6616633 C0,103.906254 7.27554345,117.074293 16.25,117.074293 C25.2244566,117.075964 32.5,103.906254 32.5,87.6616633 L32.5,87.6616633 Z" id="path-1"></path>
+        <filter x="-20.0%" y="-4.7%" width="140.0%" height="111.1%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.713724772   0 0 0 0 0.713724772   0 0 0 0 0.713724772  0 0 0 0.492498224 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图画板" transform="translate(-425.000000, -105.000000)">
+            <g id="编组-12" transform="translate(429.666667, 108.909119)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="路径">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-1"></use>
+                    <path stroke="#DEEBFE" stroke-width="0.5" d="M0.25,0.25 L32.25,0.25 L32.25,87.6616633 C32.25,95.7361884 30.445145,103.047784 27.5214725,108.339655 C26.0422926,111.016982 24.27757,113.175885 22.3141582,114.647763 C20.4460226,116.048218 18.3986843,116.824693 16.25,116.824293 C14.1012613,116.824293 12.0538304,116.047549 10.185621,114.646898 C8.2221981,113.174863 6.45747158,111.015929 4.97830072,108.338618 C2.05476155,103.046989 0.25,95.7359785 0.25,87.6616633 L0.25,87.6616633 L0.25,0.25 Z" stroke-linejoin="square" fill="#F4F9FF" fill-rule="evenodd"></path>
+                </g>
+                <polygon id="矩形" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 16.8452221 32.5 16.8452221 32.5 18.5297443 24.1666667 18.5297443"></polygon>
+                <polygon id="矩形备份-36" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 21.8987887 32.5 21.8987887 32.5 23.5833109 24.1666667 23.5833109"></polygon>
+                <polygon id="矩形备份-38" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 26.9523553 32.5 26.9523553 32.5 28.6368775 24.1666667 28.6368775"></polygon>
+                <polygon id="矩形备份-41" fill="#C2C2C2" mask="url(#mask-2)" points="24.1666667 32.0059219 32.5 32.0059219 32.5 33.6904441 24.1666667 33.6904441"></polygon>
+                <rect id="矩形" fill="#FFF8F5" mask="url(#mask-2)" x="5.33333333" y="110.090881" width="22" height="7"></rect>
+                <polygon id="路径" fill="#D6E6FF" fill-rule="nonzero" mask="url(#mask-2)" points="0 0 32.5 0 32.5 12.6339166 0 12.6339166"></polygon>
+                <rect id="光影" fill="#000000" opacity="0.100000001" mask="url(#mask-2)" x="6.03961325e-14" y="-0.241184388" width="16.6666667" height="119"></rect>
+            </g>
+        </g>
+    </g>
+</svg>
